@@ -1,5 +1,6 @@
 ### 🌐 Apps (pages.dev)
 
+- **[Shogi Check (将棋チェック)](https://shogicheck.pages.dev)** - A browser-based Shogi game analysis app.
 - **[AreaGrid](https://areagrid.pages.dev)** - An Area Puzzle solver to create, solve, and share logic puzzles.
 - **[Shogi Mate (将棋メイト)](https://shogimate.pages.dev)** - A browser-based Shogi app where you can play against AI and solve checkmate puzzles.
 - **[Z Shanten (Z向聴)](https://zshanten.pages.dev)** - A Mahjong hand efficiency calculator and training tool to find optimal discards.
